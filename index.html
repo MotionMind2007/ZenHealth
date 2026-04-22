@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenHealth - Your Modern Online Pharmacy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar relative-z">
+        <div class="navbar-container">
+            <div class="logo">
+                <i class="fas fa-notes-medical logo-icon pulse-anim"></i>
+                <span>ZenHealth</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#products" class="nav-link">Shop</a></li>
+                <li><a href="#about" class="nav-link">About Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <div class="cart-icon bounce-hover">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero section-padding relative-z">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1 float-anim-slow"></div>
+            <div class="shape shape-2 float-anim-medium"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="badge slide-in-left">Best Pharmacy 2026</span>
+                <h1 class="stagger-1">Healthcare Delivered to Your Doorstep</h1>
+                <p class="stagger-2">Get your medicines, health products, and supplements fast and securely. We care for your well-being with 24/7 support.</p>
+                <div class="hero-buttons stagger-3">
+                    <a href="#products" class="btn btn-primary shadow-hover grow-hover">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    <button id="upload-btn" class="btn btn-outline slide-hover">Upload Prescription</button>
+                </div>
+            </div>
+            <div class="hero-image zoom-in">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Medicine delivery" class="floating-img">
+                
+                <!-- Floating Card -->
+                <div class="floating-card float-anim-fast">
+                    <div class="icon-box"><i class="fas fa-shipping-fast"></i></div>
+                    <div class="text">
+                        <h4>Free Delivery</h4>
+                        <p>Orders over $50</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories section-padding bg-light">
+        <div class="container">
+            <div class="section-title reveal fade-up">
+                <h2>Explore Categories</h2>
+                <div class="line"></div>
+                <p>Everything you need for a healthier lifestyle, categorized for your convenience.</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card reveal slide-right delay-1">
+                    <div class="icon-wrapper rotate-hover"><i class="fas fa-pills"></i></div>
+                    <h3>Prescription</h3>
+                    <p>Genuine medicines</p>
+                </div>
+                <div class="category-card reveal fade-up delay-2">
+                    <div class="icon-wrapper rotate-hover"><i class="fas fa-tablets"></i></div>
+                    <h3>Over the Counter</h3>
+                    <p>Daily essentials</p>
+                </div>
+                <div class="category-card reveal slide-left delay-3">
+                    <div class="icon-wrapper rotate-hover"><i class="fas fa-leaf"></i></div>
+                    <h3>Supplements</h3>
+                    <p>Vitamins & minerals</p>
+                </div>
+                <div class="category-card reveal slide-left delay-4">
+                    <div class="icon-wrapper rotate-hover"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Medical Devices</h3>
+                    <p>Testing & care tools</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="products section-padding">
+        <div class="container">
+            <div class="section-title reveal fade-up">
+                <h2>Featured Products</h2>
+                <div class="line"></div>
+                <p>Top-rated medicines and health products selected by experts.</p>
+            </div>
+            <div class="product-grid" id="product-list">
+                <!-- Products will be dynamically loaded mapped here from JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section-padding bg-light">
+        <div class="container">
+            <div class="about-container">
+                <div class="about-image reveal slide-right">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="About ZenHealth" class="floating-img">
+                    <div class="experience-badge float-anim-medium">
+                        <h3>10+</h3>
+                        <p>Years<br>Experience</p>
+                    </div>
+                </div>
+                <div class="about-content reveal slide-left">
+                    <div class="section-title">
+                        <h2>About ZenHealth</h2>
+                        <div class="line"></div>
+                    </div>
+                    <p>At <strong>ZenHealth</strong>, we believe that accessing quality healthcare should be simple, affordable, and safe for everyone. Founded by a team of healthcare professionals, we deliver genuine medicines and health products straight to your doorstep.</p>
+                    <p>Our commitment to excellence extends 24/7 with dedicated expert support, modern technology-driven logistics, and rigorous quality check processes.</p>
+                    <ul class="about-features">
+                        <li class="bounce-hover"><i class="fas fa-shield-alt"></i> 100% Genuine Medicines</li>
+                        <li class="bounce-hover"><i class="fas fa-truck-fast"></i> Rapid & Secure Delivery</li>
+                        <li class="bounce-hover"><i class="fas fa-user-md"></i> 24/7 Pharmacist Support</li>
+                        <li class="bounce-hover"><i class="fas fa-hand-holding-heart"></i> Patient-First Approach</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="reveal fade-up">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo"><i class="fas fa-notes-medical pulse-anim"></i> ZenHealth</div>
+                <p>Your trusted online pharmacy partner offering genuine medicines, healthcare products, and 24/7 expert support.</p>
+                <div class="social-links">
+                    <a href="#" class="bounce-hover"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="bounce-hover"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="bounce-hover"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Health Ave, Medical City</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (800) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> support@ZenHealth.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ZenHealth. All rights reserved. Designed with <i class="fas fa-heart pulse-anim" style="color: #ff4757;"></i></p>
+        </div>
+    </footer>
+
+    <!-- Fake Prescription Upload Modal -->
+    <div id="prescription-modal" class="modal-overlay">
+        <div class="modal-box relative-z">
+            <div class="modal-header">
+                <h3>Upload Prescription</h3>
+                <button id="close-modal" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="upload-area" id="upload-area">
+                    <i class="fas fa-cloud-upload-alt upload-icon float-anim-slow"></i>
+                    <p>Drag & drop your prescription here or <span class="text-primary">Browse</span></p>
+                    <span class="file-hint">Supported formats: JPG, PNG, PDF (Max: 5MB)</span>
+                    <input type="file" id="file-input" hidden accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+                
+                <div id="file-info" class="file-info hidden">
+                    <div class="file-details">
+                        <i class="fas fa-file-medical"></i>
+                        <span id="file-name">my_prescription.jpg</span>
+                    </div>
+                    <button class="remove-file-btn" id="remove-file"><i class="fas fa-trash-alt"></i></button>
+                </div>
+
+                <div id="upload-progress-container" class="progress-container hidden">
+                    <div class="progress-bar-bg">
+                        <div id="upload-progress" class="progress-bar-fill"></div>
+                    </div>
+                    <p id="upload-status" class="status-text">Uploading: 0%</p>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button id="submit-upload" class="btn btn-primary w-100" disabled>Securely Submit Prescription <i class="fas fa-lock"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart" class="close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-body" id="cart-items-container">
+            <div class="empty-cart-msg">
+                <i class="fas fa-shopping-basket" style="font-size: 40px; color: #dfe4ea; margin-bottom: 10px;"></i>
+                <p>Your cart is empty.</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary w-100 shadow-hover">Proceed to Checkout <i class="fas fa-check-circle"></i></button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
